@@ -3,9 +3,22 @@
 .header {
   position: fixed;
   top: 0;
+  bottom: 90%;
   height: 10%;
   width: 100%;
   z-index: 5;
+}
+
+.header .header-title {
+  top: 0;
+}
+
+.header .header-menu {
+  position: fixed;
+  top: 0;
+  bottom: 90%;
+  height: 10%;
+  width: 100%;
 }
 
 .header .header-menu .btn-menu {
@@ -101,10 +114,10 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/52635/"]:after { content: "Tower of God Season 2: Return of the Prince"; }
 .data.title a[href^="/anime/6594/"]:after { content: "Katanagatari"; }
 .data.title a[href^="/anime/51019/"]:after { content: "Demon Slayer: Kimetsu no Yaiba Swordsmith Village Arc"; }
-.data.title a[href^="/anime/37023/"]:after { content: ""; }
+.data.title a[href^="/anime/37023/"]:after { content: "Layton Mystery Tanteisha: Katri no Nazotoki File"; }
 .data.title a[href^="/anime/21/"]:after { content: "One Piece"; }
 .data.title a[href^="/anime/56876/"]:after { content: "The Angel Next Door Spoils Me Rotten 2"; }
-.data.title a[href^="/anime/42670/"]:after { content: ""; }
+.data.title a[href^="/anime/42670/"]:after { content: "Princess Connect! Re:Dive Season 2"; }
 .data.title a[href^="/anime/50421/"]:after { content: "A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized"; }
 .data.title a[href^="/anime/40594/"]:after { content: "Suppose a Kid from the Last Dungeon Boonies Moved to a Starter Town?"; }
 .data.title a[href^="/anime/49969/"]:after { content: "Tribe Nine"; }
@@ -127,10 +140,10 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/33506/"]:after { content: "Blue Exorcist: Kyoto Saga"; }
 .data.title a[href^="/anime/36882/"]:after { content: "Arifureta: From Commonplace to World's Strongest"; }
 .data.title a[href^="/anime/37171/"]:after { content: "Asobi Asobase: Workshop of Fun"; }
-.data.title a[href^="/anime/38572/"]:after { content: ""; }
+.data.title a[href^="/anime/38572/"]:after { content: "Assassins Pride"; }
 .data.title a[href^="/anime/55310/"]:after { content: "My New Boss Is Goofy"; }
 .data.title a[href^="/anime/5081/"]:after { content: "Bakemonogatari"; }
-.data.title a[href^="/anime/39195/"]:after { content: ""; }
+.data.title a[href^="/anime/39195/"]:after { content: "Beastars"; }
 .data.title a[href^="/anime/37716/"]:after { content: "As Miss Beelzebub Likes."; }
 .data.title a[href^="/anime/50854/"]:after { content: "Handyman Saitou in Another World"; }
 .data.title a[href^="/anime/34618/"]:after { content: "BLEND-S"; }
@@ -160,10 +173,10 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/34543/"]:after { content: "DIVE!!"; }
 .data.title a[href^="/anime/53421/"]:after { content: "Hokkaido Gals Are Super Adorable!"; }
 .data.title a[href^="/anime/38691/"]:after { content: "Dr. Stone"; }
-.data.title a[href^="/anime/48549/"]:after { content: ""; }
+.data.title a[href^="/anime/48549/"]:after { content: "Dr. Stone: New World"; }
 .data.title a[href^="/anime/55644/"]:after { content: "Dr. Stone: New World Part 2"; }
 .data.title a[href^="/anime/50612/"]:after { content: "Dr. Stone: Ryusui"; }
-.data.title a[href^="/anime/40852/"]:after { content: ""; }
+.data.title a[href^="/anime/40852/"]:after { content: "Dr. Stone: Stone Wars"; }
 .data.title a[href^="/anime/52701/"]:after { content: "Delicious in Dungeon"; }
 .data.title a[href^="/anime/28121/"]:after { content: "Is It Wrong to Try to Pick Up Girls in a Dungeon?"; }
 .data.title a[href^="/anime/37347/"]:after { content: "Is It Wrong to Try to Pick Up Girls in a Dungeon? II"; }
@@ -281,7 +294,7 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/63376/"]:after { content: "My Ribdiculous Reincarnation"; }
 .data.title a[href^="/anime/52973/"]:after { content: "The Café Terrace and Its Goddesses"; }
 .data.title a[href^="/anime/41812/"]:after { content: "Mother of the Goddess' Dormitory"; }
-.data.title a[href^="/anime/34209/"]:after { content: ""; }
+.data.title a[href^="/anime/34209/"]:after { content: "Meiji Tokyo Renka"; }
 .data.title a[href^="/anime/38778/"]:after { content: "Ao-chan Can't Study!"; }
 .data.title a[href^="/anime/35828/"]:after { content: "How to Keep a Mummy"; }
 .data.title a[href^="/anime/60732/"]:after { content: "The Water Magician"; }
@@ -320,7 +333,7 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/50739/"]:after { content: "The Angel Next Door Spoils Me Rotten"; }
 .data.title a[href^="/anime/40834/"]:after { content: "Ranking of Kings"; }
 .data.title a[href^="/anime/11179/"]:after { content: "Listen to Me, Girls. I Am Your Father!"; }
-.data.title a[href^="/anime/39292/"]:after { content: ""; }
+.data.title a[href^="/anime/39292/"]:after { content: "Princess Connect! Re:Dive"; }
 .data.title a[href^="/anime/37202/"]:after { content: "Radiant"; }
 .data.title a[href^="/anime/31240/"]:after { content: "Re:ZERO -Starting Life in Another World-"; }
 .data.title a[href^="/anime/38414/"]:after { content: "Re:ZERO -Starting Life in Another World- The Frozen Bond"; }
@@ -373,15 +386,15 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/3588/"]:after { content: "Soul Eater"; }
 .data.title a[href^="/anime/52991/"]:after { content: "Frieren: Beyond Journey's End"; }
 .data.title a[href^="/anime/59978/"]:after { content: "Frieren: Beyond Journey's End Season 2"; }
-.data.title a[href^="/anime/50265/"]:after { content: ""; }
-.data.title a[href^="/anime/50602/"]:after { content: ""; }
-.data.title a[href^="/anime/53887/"]:after { content: ""; }
+.data.title a[href^="/anime/50265/"]:after { content: "Spy x Family"; }
+.data.title a[href^="/anime/50602/"]:after { content: "Spy x Family Part 2"; }
+.data.title a[href^="/anime/53887/"]:after { content: "Spy x Family Season 2"; }
 .data.title a[href^="/anime/59027/"]:after { content: "Spy x Family Season 3"; }
 .data.title a[href^="/anime/14289/"]:after { content: "Say \"I Love You.\""; }
 .data.title a[href^="/anime/36817/"]:after { content: "Miss Caretaker of Sunohara-sou"; }
 .data.title a[href^="/anime/62076/"]:after { content: "Smoking Behind the Supermarket with You"; }
 .data.title a[href^="/anime/11757/"]:after { content: "Sword Art Online"; }
-.data.title a[href^="/anime/36475/"]:after { content: ""; }
+.data.title a[href^="/anime/36475/"]:after { content: "Sword Art Online Alternative: Gun Gale Online"; }
 .data.title a[href^="/anime/21881/"]:after { content: "Sword Art Online II"; }
 .data.title a[href^="/anime/31765/"]:after { content: "Sword Art Online the Movie: Ordinal Scale"; }
 .data.title a[href^="/anime/20021/"]:after { content: "Sword Art Online: Extra Edition"; }
@@ -452,24 +465,24 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/30654/"]:after { content: "Assassination Classroom Second Season"; }
 .data.title a[href^="/anime/38753/"]:after { content: "O Maidens in Your Savage Season"; }
 .data.title a[href^="/anime/22789/"]:after { content: "Barakamon"; }
-.data.title a[href^="/anime/40935/"]:after { content: ""; }
+.data.title a[href^="/anime/40935/"]:after { content: "Beastars 2nd Season"; }
 .data.title a[href^="/anime/41266/"]:after { content: "Extra Olympia Kyklos"; }
 .data.title a[href^="/anime/269/"]:after { content: "Bleach"; }
 .data.title a[href^="/anime/35712/"]:after { content: "My Girlfriend is Shobitch"; }
 .data.title a[href^="/anime/38302/"]:after { content: "A Destructive God Sits Next to Me"; }
 .data.title a[href^="/anime/15605/"]:after { content: "Brothers Conflict"; }
-.data.title a[href^="/anime/53411/"]:after { content: ""; }
+.data.title a[href^="/anime/53411/"]:after { content: "Buddy Daddies"; }
 .data.title a[href^="/anime/34525/"]:after { content: "A Centaur's Life"; }
 .data.title a[href^="/anime/40960/"]:after { content: "Drug Store in Another World: The Slow Life of a Cheat Pharmacist"; }
 .data.title a[href^="/anime/59135/"]:after { content: "I'm Getting Married to a Girl I Hate in My Class"; }
 .data.title a[href^="/anime/1/"]:after { content: "Cowboy Bebop"; }
 .data.title a[href^="/anime/37597/"]:after { content: "Dakaichi: I'm Being Harassed By the Sexiest Man of the Year"; }
 .data.title a[href^="/anime/48779/"]:after { content: "Deaimon: Recipe for Happiness"; }
-.data.title a[href^="/anime/38668/"]:after { content: ""; }
+.data.title a[href^="/anime/38668/"]:after { content: "Dorohedoro"; }
 .data.title a[href^="/anime/40956/"]:after { content: "Fire Force Season 2"; }
 .data.title a[href^="/anime/5114/"]:after { content: "Fullmetal Alchemist: Brotherhood"; }
 .data.title a[href^="/anime/48760/"]:after { content: "Skeleton Knight in Another World"; }
-.data.title a[href^="/anime/23251/"]:after { content: ""; }
+.data.title a[href^="/anime/23251/"]:after { content: "Gugure! Kokkuri-san"; }
 .data.title a[href^="/anime/28891/"]:after { content: "Haikyu!! 2nd Season"; }
 .data.title a[href^="/anime/53200/"]:after { content: "The Devil is a Part-Timer! Season 2 Part 2"; }
 .data.title a[href^="/anime/41694/"]:after { content: "Cells at Work! CODE BLACK!"; }
@@ -502,7 +515,7 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/37426/"]:after { content: "Sarazanmai"; }
 .data.title a[href^="/anime/44074/"]:after { content: "Link Click"; }
 .data.title a[href^="/anime/35788/"]:after { content: "Food Wars! The Third Plate"; }
-.data.title a[href^="/anime/21507/"]:after { content: ""; }
+.data.title a[href^="/anime/21507/"]:after { content: "Soul Eater NOT!"; }
 .data.title a[href^="/anime/36474/"]:after { content: "Sword Art Online: Alicization"; }
 .data.title a[href^="/anime/39597/"]:after { content: "Sword Art Online: Alicization - War of Underworld"; }
 .data.title a[href^="/anime/40540/"]:after { content: "Sword Art Online: Alicization - War of Underworld Part 2"; }
@@ -544,7 +557,7 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/36407/"]:after { content: "Wise Man's Grandchild"; }
 .data.title a[href^="/anime/41103/"]:after { content: "Koikimo"; }
 .data.title a[href^="/anime/35434/"]:after { content: "Convenience Store Boy Friends"; }
-.data.title a[href^="/anime/48633/"]:after { content: ""; }
+.data.title a[href^="/anime/48633/"]:after { content: "Liar Liar"; }
 .data.title a[href^="/anime/17265/"]:after { content: "Log Horizon"; }
 .data.title a[href^="/anime/59207/"]:after { content: "Dealing with Mikadono Sisters Is a Breeze"; }
 .data.title a[href^="/anime/40708/"]:after { content: "Monster Girl Doctor"; }
@@ -606,10 +619,10 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/59068/"]:after { content: "Delicious in Dungeon Season 2"; }
 .data.title a[href^="/anime/57859/"]:after { content: "A Mangaka's Weirdly Wonderful Workplace"; }
 .data.title a[href^="/anime/37033/"]:after { content: "Today's Menu for the Emiya Family"; }
-.data.title a[href^="/anime/32212/"]:after { content: ""; }
+.data.title a[href^="/anime/32212/"]:after { content: "Ensemble Stars!"; }
 .data.title a[href^="/anime/22297/"]:after { content: "Fate/stay night [Unlimited Blade Works]"; }
 .data.title a[href^="/anime/60508/"]:after { content: "See You Tomorrow at the Food Court"; }
-.data.title a[href^="/anime/49310/"]:after { content: ""; }
+.data.title a[href^="/anime/49310/"]:after { content: "Fruits Basket: Prelude"; }
 .data.title a[href^="/anime/33222/"]:after { content: "The Highschool Life of a Fudanshi"; }
 .data.title a[href^="/anime/41120/"]:after { content: "The Millionaire Detective – Balance: Unlimited"; }
 .data.title a[href^="/anime/41025/"]:after { content: "To Your Eternity"; }
@@ -620,7 +633,7 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/36028/"]:after { content: "Golden Kamuy"; }
 .data.title a[href^="/anime/37989/"]:after { content: "Golden Kamuy Season 2"; }
 .data.title a[href^="/anime/40059/"]:after { content: "Golden Kamuy Season 3"; }
-.data.title a[href^="/anime/40052/"]:after { content: ""; }
+.data.title a[href^="/anime/40052/"]:after { content: "Great Pretender"; }
 .data.title a[href^="/anime/62535/"]:after { content: "Hanaori-san Still Wants to Fight in the Next Life"; }
 .data.title a[href^="/anime/48413/"]:after { content: "The Devil is a Part-Timer! Season 2"; }
 .data.title a[href^="/anime/39586/"]:after { content: "Cells at Work!!"; }
@@ -649,7 +662,7 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/40571/"]:after { content: "Wandering Witch: The Journey of Elaina"; }
 .data.title a[href^="/anime/62601/"]:after { content: "Marriagetoxin"; }
 .data.title a[href^="/anime/61211/"]:after { content: "Tune In to the Midnight Heart"; }
-.data.title a[href^="/anime/55318/"]:after { content: ""; }
+.data.title a[href^="/anime/55318/"]:after { content: "Medalist"; }
 .data.title a[href^="/anime/36616/"]:after { content: "Mob Psycho 100 Reigen: The Miraculous Unknown Psychic"; }
 .data.title a[href^="/anime/57353/"]:after { content: "The Fated Magical Princess: Who Made Me a Princess"; }
 .data.title a[href^="/anime/17074/"]:after { content: "Monogatari Series: Second Season"; }
@@ -691,7 +704,7 @@ MatchTemplate=/[TYPE]/[ID]/
 .data.title a[href^="/anime/60395/"]:after { content: "The Invisible Man and His Soon-to-Be Wife"; }
 .data.title a[href^="/anime/53447/"]:after { content: "To Be Hero X"; }
 .data.title a[href^="/anime/48580/"]:after { content: "The Case Study of Vanitas"; }
-.data.title a[href^="/anime/37521/"]:after { content: ""; }
+.data.title a[href^="/anime/37521/"]:after { content: "Vinland Saga"; }
 .data.title a[href^="/anime/49587/"]:after { content: "All Saints Street 3"; }
 .data.title a[href^="/anime/60326/"]:after { content: "There's No Freaking Way I'll be Your Lover! Unless..."; }
 .data.title a[href^="/anime/59597/"]:after { content: "Witch Watch"; }
