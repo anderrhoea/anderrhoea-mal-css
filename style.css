@@ -10,7 +10,7 @@
 }
 
 .header .header-title {
-  height: 70%;
+  height: 50%;
   width: auto;
     aspect-ratio: 6.5 / 1;
     background-size: contain;
@@ -995,17 +995,39 @@ MatchTemplate=/[TYPE]/[ID]/
 /* end tags code*/
 
 .list-container {
-  width: auto; 
-  height: 100%;
-  max-width: 93%;
-  margin-left: 3%;
-  margin-right: 0;
-  padding-top: 17vh;
-  padding-left: 2vh;
-    background-color: rgba(0, 0, 0, 0.5);
-    border: none;
-    z-index: 5;
+  position: fixed;
+  top: 15vh;
+  bottom: 0;
+  left: 2%;
+  right: 0;
+  width: auto;
+  height: auto ;
+  margin: 0;
+  padding: 0 7vh 0 0 !important;
+  background-color: rgba(0, 0, 0, 0.5);
+    overflow: hidden !important;
+    box-sizing: content-box !important;
+}
 
+.list-container .list-block {
+  position: absolute;
+  top: 0 ;
+  bottom: 0;
+  left: 0 ;
+  right: 0 ;
+
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  
+  padding: 2vh 2vh 0 2vh !important;
+  box-sizing: border-box !important;
+
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+
+  z-index: 6;
 }
 
 .list-container .cover-block {
@@ -1019,7 +1041,7 @@ MatchTemplate=/[TYPE]/[ID]/
   margin-right: 0;
   overflow: hidden;
   z-index: 3;
-  background: url("pelabackground.jpg") center center / cover no-repeat;
+  background-color: rgba(0, 0, 0, 0.8);
 }
 
 .list-container .cover-block .image-container {
@@ -1095,6 +1117,8 @@ MatchTemplate=/[TYPE]/[ID]/
 
 .list-container .list-unit {
   width: auto;
+  height: auto !important;
+  min-height: 100%;
   margin-left: 0;
   margin-right: 0;
 }
@@ -1141,7 +1165,12 @@ MatchTemplate=/[TYPE]/[ID]/
     display: none;
 }
 
+.list-table .list-table-data .data.image {
+    padding-top:0;
+}
+
 .list-table .list-table-data .data.image .image {
+    
     height: auto;
     width: 100%;
 }
@@ -1152,10 +1181,20 @@ MatchTemplate=/[TYPE]/[ID]/
 
 .list-table .list-table-data .data.score {
     position: absolute;
-    top: 2%;
-    left: 6%;
+    top: 0;
+    left: 0;
+    width: 40%;
     font-size: 4vh;
     border: none;
+    background-color: rgba(0,0,0,.3);
+    align-items: center;
+  justify-content: center;
+  display: flex !important;
+}
+
+.list-table .list-table-data .data.score .link {
+    color: white;
+    
 }
 
 .data.title .icon-watch2 {
@@ -1169,6 +1208,11 @@ MatchTemplate=/[TYPE]/[ID]/
     line-height: 1.3;               /* spacing between lines */
   min-height: calc(2 * 1.3em);    /* reserve two lines */
   overflow: hidden;
+    color: white;
+}
+
+span.edit a, span.more a, .list-table .list-table-data .data.title .add-edit-more {
+    color: white;
 }
 
 .list-table .list-table-data .data.title .rewatching, .list-table .list-table-data .data.title .rereading, .list-table .list-table-data .data.title .content-status {
@@ -1211,6 +1255,8 @@ MatchTemplate=/[TYPE]/[ID]/
   justify-content: center;
   padding: 0;
   z-index: 5;
+    background-color: white;
+    border:none
 }
 
 .list-table .list-table-header .header-title.number,
@@ -1231,6 +1277,8 @@ MatchTemplate=/[TYPE]/[ID]/
   justify-content: center;
   padding: 0;
     z-index: 5;
+    background-color: white;
+    border:none
 }
 
 .list-table .list-table-header .header-title.type {
@@ -1246,6 +1294,8 @@ MatchTemplate=/[TYPE]/[ID]/
   justify-content: center;
   padding: 0;
     z-index: 5;
+    background: white url("/img/pc/ownlist/bar-table-header.png") no-repeat right 7px / 1px 22px !important;
+    border:none !important
 }
 
 .list-table .list-table-header .header-title.progress {
@@ -1261,6 +1311,8 @@ MatchTemplate=/[TYPE]/[ID]/
   justify-content: center;
   padding: 0;
     z-index: 5;
+    background: white url("/img/pc/ownlist/bar-table-header.png") no-repeat right 7px / 1px 22px !important;
+    border:none !important
 }
 
 .list-table .list-table-header .header-title.rated {
@@ -1276,6 +1328,8 @@ MatchTemplate=/[TYPE]/[ID]/
   justify-content: center;
   padding: 0;
     z-index: 5;
+    background: white url("/img/pc/ownlist/bar-table-header.png") no-repeat right 7px / 1px 22px !important;
+    border:none !important
 }
 
 footer {
