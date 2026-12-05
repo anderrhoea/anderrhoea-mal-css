@@ -36,6 +36,20 @@
   display: none;
 }
 
+.header,
+.list-container .cover-block {
+  pointer-events: none;
+}
+
+.header .header-title {
+  pointer-events: auto;
+}
+
+.list-container .status-menu-container,
+.list-container .status-menu-container * {
+  pointer-events: auto;
+}
+
 body {
   background-size: cover;         /* fill the whole window, crop the overflow */
   background-position: center;
@@ -1005,9 +1019,7 @@ MatchTemplate=/[TYPE]/[ID]/
   margin-right: 0;
   overflow: hidden;
   z-index: 3;
-  .list-container .cover-block {
   background: url("pelabackground.jpg") center center / cover no-repeat;
-}
 }
 
 .list-container .cover-block .image-container {
