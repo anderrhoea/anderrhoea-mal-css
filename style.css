@@ -38,7 +38,7 @@
 
 body {
   background-size: cover;         /* fill the whole window, crop the overflow */
-  background-position: center top;
+  background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;   /* stay still while the list scrolls */
 }
@@ -987,7 +987,7 @@ MatchTemplate=/[TYPE]/[ID]/
   margin-right: 0;
   padding-top: 3vh;
   padding-left: 2vh;
-    background: indigo;
+    background-color: rgba(0, 0, 0, 0.5);
     border: none;
     z-index: 5;
 
@@ -1027,7 +1027,7 @@ MatchTemplate=/[TYPE]/[ID]/
   height: 100% !important;
   max-width: none !important;
   object-fit: cover;
-  object-position: center top;
+  object-position: center;
 }
 
 .list-container .status-menu-container {
