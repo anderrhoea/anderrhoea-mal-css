@@ -11,6 +11,9 @@
 
 .header .header-title {
   top: 0;
+  padding-left: 5%;
+  padding-top: auto;
+  padding-bottom: auto;
 }
 
 .header .header-menu {
