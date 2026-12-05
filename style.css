@@ -12,10 +12,9 @@
 .header .header-title {
   top: 0;
   bottom: 0;
-  margin: auto 0;
-  padding-left: 5%;
-  padding-top: auto;
-  padding-bottom: auto;
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-left: 5%;
 }
 
 .header .header-menu {
@@ -1022,6 +1021,13 @@ MatchTemplate=/[TYPE]/[ID]/
   margin-right: 0;
   z-index: 7;
   background-color: none;
+}
+
+.list-container .status-menu-container .status-menu {
+  top: 0;
+  bottom: 0;
+  margin-top: auto;
+  margin-bottom: auto;
 }
 
 .list-container .list-block {
