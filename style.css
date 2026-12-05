@@ -957,6 +957,18 @@ MatchTemplate=/[TYPE]/[ID]/
   margin-right: 0;
 }
 
+.list-container .cover-block {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 10%;
+  width: 100% !important;
+  margin-left: 0;
+  margin-right: 0;
+  overflow: hidden;
+}
+
 .list-container .cover-block .image-container {
   position: absolute !important;
   top: 0;
@@ -1021,6 +1033,8 @@ MatchTemplate=/[TYPE]/[ID]/
 }
 
 .list-table .list-table-header .header-title.title {
+  height: auto;
+  width: auto;
   position: fixed;
   top: 10%;
   bottom: 85%;
@@ -1029,6 +1043,8 @@ MatchTemplate=/[TYPE]/[ID]/
 }
 
 .list-table .list-table-header .header-title.score {
+  height: auto;
+  width: auto;
   position: fixed;
   top: 10%;
   bottom: 85%;
@@ -1037,6 +1053,8 @@ MatchTemplate=/[TYPE]/[ID]/
 }
 
 .list-table .list-table-header .header-title.type {
+  height: auto;
+  width: auto;
   position: fixed;
   top: 10%;
   bottom: 85%;
@@ -1045,6 +1063,8 @@ MatchTemplate=/[TYPE]/[ID]/
 }
 
 .list-table .list-table-header .header-title.progress {
+  height: auto;
+  width: auto;
   position: fixed;
   top: 10%;
   bottom: 85%;
@@ -1053,6 +1073,8 @@ MatchTemplate=/[TYPE]/[ID]/
 }
 
 .list-table .list-table-header .header-title.tags {
+  height: auto;
+  width: auto;
   position: fixed;
   top: 10%;
   bottom: 85%;
@@ -1061,6 +1083,8 @@ MatchTemplate=/[TYPE]/[ID]/
 }
 
 .list-table .list-table-header .header-title.genre {
+  height: auto;
+  width: auto;
   position: fixed;
   top: 10%;
   bottom: 85%;
@@ -1069,6 +1093,8 @@ MatchTemplate=/[TYPE]/[ID]/
 }
 
 .list-table .list-table-header .header-title.rated {
+  height: auto;
+  width: auto;
   position: fixed;
   top: 10%;
   bottom: 85%;
