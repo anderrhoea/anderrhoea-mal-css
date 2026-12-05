@@ -41,6 +41,7 @@ body {
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;   /* stay still while the list scrolls */
+    background-image: url("https://anderrhoea.github.io/anderrhoea-mal-css/background.gif");
 }
 
 .list-menu-float {
