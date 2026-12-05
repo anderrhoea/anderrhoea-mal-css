@@ -6,10 +6,15 @@
   bottom: 90%;
   height: 10%;
   width: 100%;
-  z-index: 5;
+  z-index: 6;
 }
 
 .header .header-title {
+  height: 70%;
+  width: auto;
+    aspect-ratio: 6.5 / 1;
+    background-size: contain;
+    background-position: left center;
   top: 0;
   bottom: 0;
   margin-top: auto;
@@ -31,6 +36,13 @@
   display: none;
 }
 
+body {
+  background-size: cover;         /* fill the whole window, crop the overflow */
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;   /* stay still while the list scrolls */
+}
+
 .list-menu-float {
   display: none;
 }
@@ -38,7 +50,7 @@
 /* COVER SIZE */
 .data.image a:after{
   width: auto;
-  height: 60%;
+  height: 58%;
   max-width: 35%;
 }
 
@@ -46,7 +58,7 @@
 /* COVER POSITION */
 .data.image a:after{
 position: fixed;
-top: 10%;
+top: 18%;
 bottom: 20%;
 right: 5%;
 left: 70%;   
@@ -85,7 +97,7 @@ transition: opacity .3s linear, visibility 0s}
 .data.title a:after {
   display: block;
   position: fixed;
-  top: 10%;
+  top: 18%;
   left: 70%;
   width: 25%;
   box-sizing: border-box;
@@ -101,7 +113,6 @@ transition: opacity .3s linear, visibility 0s}
   display: -webkit-box;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
-  line-clamp: 2;
 }
 
 /* title list tool generated */
@@ -728,7 +739,7 @@ MatchTemplate=/[TYPE]/[ID]/
 /*score code*/
 .data.score span.score-label:after{
   position: fixed;
-  bottom: 30%;
+  bottom: 24%;
   right: 5%;
   left: 88%;   
   content: "";
@@ -769,7 +780,7 @@ MatchTemplate=/[TYPE]/[ID]/
 
 /* genre code */
 .list-table .list-table-data .data.genre{
-  top: 71%; 
+  top: 77%; 
   left: 70%;
   right: 5%;
   display: block !important;
@@ -810,7 +821,7 @@ MatchTemplate=/[TYPE]/[ID]/
 
 /* type code*/
 .list-table .list-table-data .data.type{
-  top: 76%; 
+  top: 82%; 
   left: 70%;
   right: 17.5%;
   display: block !important;
@@ -850,7 +861,7 @@ MatchTemplate=/[TYPE]/[ID]/
 
 /* age rating code*/
 .list-table .list-table-data .data.rated{
-  top: 76%; 
+  top: 82%; 
   left: 82.5%;
   right: 5%;
   display: block !important;
@@ -890,7 +901,7 @@ MatchTemplate=/[TYPE]/[ID]/
 
 /* progress code*/
 .list-table .list-table-data .data.progress{
-  top: 81%; 
+  top: 87%; 
   left: 70%;
   right: 5%;
   display: block !important;
@@ -930,7 +941,7 @@ MatchTemplate=/[TYPE]/[ID]/
 
 /* tags code*/
 .list-table .list-table-data .data.tags{
-  top: 86%; 
+  top: 92%; 
   left: 70%;
   right: 5%;
   display: block !important;
@@ -970,10 +981,16 @@ MatchTemplate=/[TYPE]/[ID]/
 
 .list-container {
   width: auto; 
-  max-width: 60%;
-  margin-top: 15vh;
-  margin-left: 5%;
+  height: 100%;
+  max-width: 93%;
+  margin-left: 3%;
   margin-right: 0;
+  padding-top: 3vh;
+  padding-left: 2vh;
+    background: indigo;
+    border: none;
+    z-index: 5;
+
 }
 
 .list-container .cover-block {
@@ -986,6 +1003,7 @@ MatchTemplate=/[TYPE]/[ID]/
   margin-left: 0;
   margin-right: 0;
   overflow: hidden;
+  z-index: 3;
 }
 
 .list-container .cover-block .image-container {
@@ -1023,17 +1041,39 @@ MatchTemplate=/[TYPE]/[ID]/
   margin-left: 0;
   margin-right: 0;
   z-index: 7;
-  background-color: none;
+  background-color: transparent;
 }
 
 .list-container .status-menu-container .status-menu {
+    display: flex;
+    align-items: center;
+    gap: 4vh;
+    height: 100%;
   margin: 0;
+}
+
+.status-menu-container .status-menu .status-button {
+    padding: 0 0 1vh 0;
+}
+
+.status-menu-container .search-container {
+    position: static;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.status-menu-container .search-container #search-button {
+    margin: 0;
+    padding-right: 5dvh;
 }
 
 .list-container .list-block {
   width: auto;
+  margin-top: 0;
   margin-left: 0;
   margin-right: 0;
+    
 }
 
 .list-container .list-unit {
@@ -1045,18 +1085,100 @@ MatchTemplate=/[TYPE]/[ID]/
 .list-container .list-unit .list-status-title {
   position: fixed;
   top: 10%;
+  bottom: 85%;
   right: 0;
   left: 0;
   height: 5%;
   width: 100%;
   margin-left: 0;
   margin-right: 0;
+  display: flex !important;
+  align-items: center;
+  justify-content: start;
+  padding: 0;
+  z-index: 4;
 }
 
 .list-unit .list-status-title .text {
+  height: auto;
   text-align: left;
   padding-left: 2%;
-  font-size: auto;
+  font-size: 3.5vh;
+}
+
+.list-table {
+  display: grid !important;
+  grid-template-columns: repeat(5, 10vw);
+  gap: 6vh;
+  margin-left: 1%;
+  border: 0;
+}
+
+.list-table .list-table-data {
+  display: flex;
+  flex-direction: column;
+    position: relative;
+}
+
+.list-table .list-table-data .data.status.reading, .list-table .list-table-data .data.status {
+    display: none;
+}
+
+.list-table .list-table-data .data.image .image {
+    height: auto;
+    width: 100%;
+}
+
+.list-table .list-table-data .data.number {
+    display:none;
+}
+
+.list-table .list-table-data .data.score {
+    position: absolute;
+    top: 2%;
+    left: 6%;
+    font-size: 4vh;
+    border: none;
+}
+
+.data.title .icon-watch2 {
+  display: none;
+}
+
+.list-table .list-table-data .data.title .link{
+    display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+    line-height: 1.3;               /* spacing between lines */
+  min-height: calc(2 * 1.3em);    /* reserve two lines */
+  overflow: hidden;
+}
+
+.list-table .list-table-data .data.title .rewatching, .list-table .list-table-data .data.title .rereading, .list-table .list-table-data .data.title .content-status {
+    display: none;
+}
+
+.list-table .list-item,
+.list-table .list-table-data,
+.list-table .list-item:nth-child(even),
+.list-table .list-table-data:nth-child(even),
+.list-table .list-table-data > td:not(.genre):not(.type):not(.rated):not(.progress):not(.tags):not(.score) {
+  background-color: transparent !important;
+}
+
+.list-table > .list-table-header,
+.list-table > thead,
+.list-table > tbody:has(> .list-table-header) {
+  position: absolute;
+}
+
+.list-table .list-table-header {
+  display: block;
+  height: 0;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  background: none;
 }
 
 .list-table .list-table-header .header-title.title {
@@ -1067,8 +1189,16 @@ MatchTemplate=/[TYPE]/[ID]/
   bottom: 85%;
   left: 40%;
   right: 50%;
-  text-align: center;
-  vertical-align: middle;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  z-index: 5;
+}
+
+.list-table .list-table-header .header-title.number,
+.list-table .list-table-header .header-title.image {
+  display: none !important;
 }
 
 .list-table .list-table-header .header-title.score {
@@ -1079,8 +1209,11 @@ MatchTemplate=/[TYPE]/[ID]/
   bottom: 85%;
   left: 50%;
   right: 40%;
-  text-align: center;
-  vertical-align: middle;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+    z-index: 5;
 }
 
 .list-table .list-table-header .header-title.type {
@@ -1091,8 +1224,11 @@ MatchTemplate=/[TYPE]/[ID]/
   bottom: 85%;
   left: 60%;
   right: 30%;
-  text-align: center;
-  vertical-align: middle;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+    z-index: 5;
 }
 
 .list-table .list-table-header .header-title.progress {
@@ -1103,8 +1239,11 @@ MatchTemplate=/[TYPE]/[ID]/
   bottom: 85%;
   left: 70%;
   right: 20%;
-  text-align: center;
-  vertical-align: middle;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+    z-index: 5;
 }
 
 .list-table .list-table-header .header-title.rated {
@@ -1115,6 +1254,13 @@ MatchTemplate=/[TYPE]/[ID]/
   bottom: 85%;
   left: 80%;
   right: 10%;
-  text-align: center;
-  vertical-align: middle;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+    z-index: 5;
+}
+
+footer {
+    display: none;
 }
