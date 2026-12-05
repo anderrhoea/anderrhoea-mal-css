@@ -1025,6 +1025,7 @@ MatchTemplate=/[TYPE]/[ID]/
   top: 10%;
   bottom: 85%;
   left: 20%;
+  right: 70%;
 }
 
 .list-table .list-table-header .header-title.score {
@@ -1032,6 +1033,7 @@ MatchTemplate=/[TYPE]/[ID]/
   top: 10%;
   bottom: 85%;
   left: 30%;
+  right: 60%;
 }
 
 .list-table .list-table-header .header-title.type {
@@ -1039,6 +1041,7 @@ MatchTemplate=/[TYPE]/[ID]/
   top: 10%;
   bottom: 85%;
   left: 40%;
+  right: 50%;
 }
 
 .list-table .list-table-header .header-title.progress {
@@ -1046,6 +1049,7 @@ MatchTemplate=/[TYPE]/[ID]/
   top: 10%;
   bottom: 85%;
   left: 50%;
+  right: 40%;
 }
 
 .list-table .list-table-header .header-title.tags {
@@ -1053,6 +1057,7 @@ MatchTemplate=/[TYPE]/[ID]/
   top: 10%;
   bottom: 85%;
   left: 60%;
+  right: 30%;
 }
 
 .list-table .list-table-header .header-title.genre {
@@ -1060,6 +1065,7 @@ MatchTemplate=/[TYPE]/[ID]/
   top: 10%;
   bottom: 85%;
   left: 70%;
+  right: 20%;
 }
 
 .list-table .list-table-header .header-title.rated {
@@ -1067,4 +1073,5 @@ MatchTemplate=/[TYPE]/[ID]/
   top: 10%;
   bottom: 85%;
   left: 80%;
+  right: 10%;
 }
