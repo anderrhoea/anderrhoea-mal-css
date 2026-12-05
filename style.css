@@ -1005,6 +1005,9 @@ MatchTemplate=/[TYPE]/[ID]/
   margin-right: 0;
   overflow: hidden;
   z-index: 3;
+  .list-container .cover-block {
+  background: url("pelabackground.jpg") center center / cover no-repeat;
+}
 }
 
 .list-container .cover-block .image-container {
@@ -1020,6 +1023,7 @@ MatchTemplate=/[TYPE]/[ID]/
 }
 
 .cover-block .image-container img {
+  visibility: hidden;
   position: absolute !important;
   top: 0;
   left: 0;
