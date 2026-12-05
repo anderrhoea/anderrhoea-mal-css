@@ -995,39 +995,23 @@ MatchTemplate=/[TYPE]/[ID]/
 /* end tags code*/
 
 .list-container {
-  position: fixed;
-  top: 15vh;
-  bottom: 0;
-  left: 2%;
-  right: 0;
-  width: auto;
-  height: auto ;
-  margin: 0;
-  padding: 0 7vh 0 0 !important;
+  position: relative;       /* normal flow again, no inner scroll box */
+  top: auto;
+  bottom: auto;
+  height: auto;
+  left: auto;
+  width: 94%;
+  margin: 15vh 0 0 3.5%;    /* space for the bars */
+  padding: 0 !important;
+  box-sizing: border-box;
   background-color: rgba(0, 0, 0, 0.5);
-    overflow: hidden !important;
-    box-sizing: content-box !important;
 }
 
 .list-container .list-block {
-  position: absolute;
-  top: 0 ;
-  bottom: 0;
-  left: 0 ;
-  right: 0 ;
-
-  width: 100% !important;
-  height: auto !important;
-  min-height: 0 !important;
-  max-height: none !important;
-  
-  padding: 2vh 2vh 0 2vh !important;
-  box-sizing: border-box !important;
-
-  overflow-y: auto !important;
-  overflow-x: hidden !important;
-
-  z-index: 6;
+  position: static;
+  overflow: visible !important;
+  height: auto;
+  padding: 2vh;
 }
 
 .list-container .cover-block {
@@ -1041,7 +1025,7 @@ MatchTemplate=/[TYPE]/[ID]/
   margin-right: 0;
   overflow: hidden;
   z-index: 3;
-  background-color: rgba(0, 0, 0, 0.8);
+  background-color: #112c6b;
 }
 
 .list-container .cover-block .image-container {
