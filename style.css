@@ -970,14 +970,15 @@ MatchTemplate=/[TYPE]/[ID]/
 }
 
 .list-container .cover-block .image-container {
-  position: absolute !important;
+  position: fixed !important;
   top: 0;
   left: 0;
   width: 100% !important;
-  height: 100% !important;
+  height: 10vh !important;
   padding: 0 !important;
   margin: 0 !important;
   display: block !important;
+  overflow: hidden;
 }
 
 .cover-block .image-container img {
